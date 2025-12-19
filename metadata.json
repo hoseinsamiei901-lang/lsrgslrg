@@ -1,0 +1,7 @@
+{
+  "name": "اگه بشه (Age Bashe)",
+  "description": "پلتفرم هوشمند مدیریت مصرف انرژی و مسئولیت اجتماعی با رویکرد پاداش‌محور و تعاملی",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
